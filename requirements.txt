@@ -1,0 +1,5 @@
+# Stage 0 & Stage 1 core dependencies (all free & open-source)
+# PySide6 (Qt6) is LGPL-3.0
+PySide6>=6.7.0
+# Testing (MIT)
+pytest>=8.0.0
